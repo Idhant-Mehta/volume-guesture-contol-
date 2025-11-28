@@ -147,17 +147,7 @@ volume-guesture-contol-/
 └── README.md                # This file
 ```
 
-## 🤝 Contributing
 
-Feel free to fork this repository and submit pull requests for improvements!
-
-## 📄 License
-
-This project is open source and available for educational purposes.
-
-## ⚠️ Notes
-
-- This application is designed for **Windows** due to the `pycaw` library for audio control
 - Ensure adequate lighting for better hand detection
 - Adjust `MIN_DIST` and `MAX_DIST` based on your camera setup and hand distance
 
