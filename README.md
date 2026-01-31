@@ -154,3 +154,9 @@ volume-guesture-contol-/
 ---
 
 Made with ❤️ using Python, OpenCV, and MediaPipe
+
+<img width="846" height="689" alt="Hand gesture with low volume - pinched fingers showing 0% volume" src="https://github.com/user-attachments/assets/21f1b751-9c49-46ed-a26a-6aa6a28f37d8" />
+<img width="906" height="705" alt="Hand gesture with high volume - spread fingers showing 96% volume" src="https://github.com/user-attachments/assets/08d0d6a4-70c2-4ea7-b2a9-d7934811058a" />
+
+
+https://github.com/user-attachments/assets/c9f5880d-0118-4c46-9cf8-cc6908f85e20
