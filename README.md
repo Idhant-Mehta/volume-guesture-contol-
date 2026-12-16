@@ -2,7 +2,7 @@
 
 Control your system volume using hand gestures detected via your webcam. This project uses **MediaPipe** for hand tracking and **OpenCV** for video processing.
 
-![Python](https://img.shields.io/badge/Python-3.7%2B-blue)
+![Python](https://img.shields.io/badge/Python-3.11-blue)
 ![OpenCV](https://img.shields.io/badge/OpenCV-4.x-green)
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-Hands-orange)
 ![Platform](https://img.shields.io/badge/Platform-Windows-lightgrey)
@@ -17,19 +17,20 @@ Control your system volume using hand gestures detected via your webcam. This pr
 
 ## 🔧 Requirements
 
-- Python 3.7 or higher
+- Python 3.11 in a fresh virtual environment
 - Windows OS (for pycaw audio control)
 - Webcam
 
 ### Dependencies
 
 ```
-opencv-python
-mediapipe
-numpy
-pycaw
+mediapipe==0.10.21
+numpy<2
+pycaw==20240210
 comtypes
 ```
+
+MediaPipe installs OpenCV through `opencv-contrib-python`. The versions above keep the `mp.solutions.hands` and `GetSpeakers().Activate()` APIs used by the script.
 
 ## 💾 Installation
 
@@ -41,7 +42,7 @@ comtypes
 
 2. **Install required packages:**
    ```bash
-   pip install opencv-python mediapipe numpy pycaw comtypes
+   python -m pip install "mediapipe==0.10.21" "numpy<2" "pycaw==20240210" comtypes
    ```
 
 ## 🚀 Usage
